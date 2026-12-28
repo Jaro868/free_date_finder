@@ -169,3 +169,8 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+.venv/
+links.txt
+__pycache__/
+.pytest_cache/
+__pycache__/
